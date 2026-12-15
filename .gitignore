@@ -1,0 +1,13 @@
+# Зависимостей нет: проект на чистом HTML/CSS/JS.
+node_modules/
+npm-debug.log*
+
+# Временные файлы ОС и редакторов
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Локальные артефакты
+coverage/
+*.log

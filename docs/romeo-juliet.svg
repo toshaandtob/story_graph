@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="876" height="552" viewBox="0 0 876 552" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif">
+<title>Сюжетный граф: Ромео и Джульетта</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="arr-cause" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#db2777"/></marker>
+<marker id="arr-lead" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#64748b"/></marker>
+<marker id="arr-parallel" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#0284c7"/></marker>
+<marker id="arr-loop" viewBox="0 0 10 10" refX="8.6" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#d97706"/></marker>
+</defs>
+<path d="M 244 84 C 284.7 84, 300.3 84, 341 84" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#arr-lead)" stroke-linecap="round"/>
+<path d="M 532 84 C 572.7 84, 588.3 84, 629 84" fill="none" stroke="#db2777" stroke-width="2.4" marker-end="url(#arr-cause)" stroke-linecap="round"/>
+<path d="M 344 84 L 270 84 Q 260 84 260 94 L 260 204 Q 260 212 252 212 L 244 212" fill="none" stroke="#0284c7" stroke-width="1.9" stroke-dasharray="8 6" marker-end="url(#arr-parallel)" stroke-linecap="round"/>
+<path d="M 632 84 L 558 84 Q 548 84 548 94 L 548 162 Q 548 172 538 172 L 270 172 Q 260 172 260 182 L 260 204 Q 260 212 252 212 L 244 212" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#arr-lead)" stroke-linecap="round"/>
+<path d="M 244 212 C 284.7 212, 300.3 212, 341 212" fill="none" stroke="#db2777" stroke-width="2.4" marker-end="url(#arr-cause)" stroke-linecap="round"/>
+<path d="M 532 212 C 572.7 212, 588.3 212, 629 212" fill="none" stroke="#64748b" stroke-width="1.7" marker-end="url(#arr-lead)" stroke-linecap="round"/>
+<path d="M 632 212 L 558 212 Q 548 212 548 222 L 548 290 Q 548 300 538 300 L 270 300 Q 260 300 260 310 L 260 332 Q 260 340 252 340 L 244 340" fill="none" stroke="#db2777" stroke-width="2.4" marker-end="url(#arr-cause)" stroke-linecap="round"/>
+<path d="M 244 340 C 284.7 340, 300.3 340, 341 340" fill="none" stroke="#db2777" stroke-width="2.4" marker-end="url(#arr-cause)" stroke-linecap="round"/>
+<path d="M 532 340 C 572.7 340, 588.3 340, 629 340" fill="none" stroke="#db2777" stroke-width="2.4" marker-end="url(#arr-cause)" stroke-linecap="round"/>
+<path d="M 632 340 L 558 340 Q 548 340 548 350 L 548 418 Q 548 428 538 428 L 270 428 Q 260 428 260 438 L 260 460 Q 260 468 252 468 L 244 468" fill="none" stroke="#db2777" stroke-width="2.4" marker-end="url(#arr-cause)" stroke-linecap="round"/>
+<path d="M 244 468 C 284.7 468, 300.3 468, 341 468" fill="none" stroke="#db2777" stroke-width="2.4" marker-end="url(#arr-cause)" stroke-linecap="round"/>
+<path d="M 532 468 C 572.7 468, 588.3 468, 629 468" fill="none" stroke="#db2777" stroke-width="2.4" marker-end="url(#arr-cause)" stroke-linecap="round"/>
+<path d="M 632 468 L 558 468 Q 548 468 548 458 L 548 142 Q 548 132 538 132 L 270 132 Q 260 132 260 122 L 260 92 Q 260 84 252 84 L 244 84" fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="9 5" marker-end="url(#arr-loop)" stroke-linecap="round"/>
+<text x="292.5" y="77" font-size="9.8" fill="#64748b" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">бал в доме врагов</text>
+<text x="580.5" y="77" font-size="9.8" fill="#64748b" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">влюблённость</text>
+<text x="268" y="152" font-size="9.8" fill="#64748b" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">Тибальт замечает</text>
+<text x="404" y="165" font-size="9.8" fill="#64748b" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">тайный брак</text>
+<text x="292.5" y="205" font-size="9.8" fill="#64748b" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">месть за Меркуцио</text>
+<text x="580.5" y="205" font-size="9.8" fill="#64748b" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">родители торопят</text>
+<text x="404" y="293" font-size="9.8" fill="#64748b" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">план Лоренцо</text>
+<text x="292.5" y="333" font-size="9.8" fill="#64748b" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">письмо Ромео</text>
+<text x="580.5" y="333" font-size="9.8" fill="#64748b" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">весть не дошла</text>
+<text x="404" y="421" font-size="9.8" fill="#64748b" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">спешит в склеп</text>
+<text x="292.5" y="461" font-size="9.8" fill="#64748b" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">Джульетта встаёт</text>
+<text x="580.5" y="461" font-size="9.8" fill="#64748b" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">смерть детей</text>
+<text x="556" y="304" font-size="9.8" fill="#64748b" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" font-weight="600">кольцо композиции</text>
+<g transform="translate(150 84)">
+<rect x="-94" y="-32" width="188" height="64" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.6"/>
+<rect x="-94" y="-32" width="7" height="64" rx="3.5" fill="#3b82f6"/>
+<text x="-65" y="4" font-size="11" font-weight="800" fill="#3b82f6">1</text>
+<text x="-51" y="3" font-size="12" font-weight="700" fill="#0f172a"><tspan x="-51" dy="0">Вражда семей</tspan></text>
+<text x="84" y="24" font-size="9" font-weight="700" fill="#3b82f6" text-anchor="end" letter-spacing="0.4">ЗАВЯЗКА</text>
+</g>
+<g transform="translate(438 84)">
+<rect x="-94" y="-32" width="188" height="64" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<rect x="-94" y="-32" width="7" height="64" rx="3.5" fill="#64748b"/>
+<text x="-65" y="4" font-size="11" font-weight="800" fill="#64748b">2</text>
+<text x="-51" y="3" font-size="12" font-weight="700" fill="#0f172a"><tspan x="-51" dy="0">Бал у Капулетти</tspan></text>
+<text x="84" y="24" font-size="9" font-weight="700" fill="#64748b" text-anchor="end" letter-spacing="0.4">СОБЫТИЕ</text>
+</g>
+<g transform="translate(726 84)">
+<rect x="-94" y="-32" width="188" height="64" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<rect x="-94" y="-32" width="7" height="64" rx="3.5" fill="#64748b"/>
+<text x="-65" y="4" font-size="11" font-weight="800" fill="#64748b">3</text>
+<text x="-51" y="3" font-size="12" font-weight="700" fill="#0f172a"><tspan x="-51" dy="0">Тайное венчание</tspan></text>
+<text x="84" y="24" font-size="9" font-weight="700" fill="#64748b" text-anchor="end" letter-spacing="0.4">СОБЫТИЕ</text>
+</g>
+<g transform="translate(150 212)">
+<rect x="-94" y="-32" width="188" height="64" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<rect x="-94" y="-32" width="7" height="64" rx="3.5" fill="#ea580c"/>
+<text x="-65" y="4" font-size="11" font-weight="800" fill="#ea580c">4</text>
+<text x="-51" y="3" font-size="12" font-weight="700" fill="#0f172a"><tspan x="-51" dy="0">Ссора на площади</tspan></text>
+<text x="84" y="24" font-size="9" font-weight="700" fill="#ea580c" text-anchor="end" letter-spacing="0.4">КОНФЛИКТ</text>
+</g>
+<g transform="translate(438 212)">
+<rect x="-94" y="-32" width="188" height="64" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<rect x="-94" y="-32" width="7" height="64" rx="3.5" fill="#ea580c"/>
+<text x="-65" y="4" font-size="11" font-weight="800" fill="#ea580c">5</text>
+<text x="-51" y="3" font-size="12" font-weight="700" fill="#0f172a"><tspan x="-51" dy="0">Изгнание Ромео</tspan></text>
+<text x="84" y="24" font-size="9" font-weight="700" fill="#ea580c" text-anchor="end" letter-spacing="0.4">КОНФЛИКТ</text>
+</g>
+<g transform="translate(726 212)">
+<rect x="-94" y="-32" width="188" height="64" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
+<rect x="-94" y="-32" width="7" height="64" rx="3.5" fill="#ea580c"/>
+<text x="-65" y="4" font-size="11" font-weight="800" fill="#ea580c">6</text>
+<text x="-51" y="3" font-size="12" font-weight="700" fill="#0f172a"><tspan x="-51" dy="0">Брак с Парисом</tspan></text>
+<text x="84" y="24" font-size="9" font-weight="700" fill="#ea580c" text-anchor="end" letter-spacing="0.4">КОНФЛИКТ</text>
+</g>
+<g transform="translate(150 340)">
+<rect x="-94" y="-32" width="188" height="64" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="1.6"/>
+<rect x="-94" y="-32" width="7" height="64" rx="3.5" fill="#64748b"/>
+<text x="-65" y="4" font-size="11" font-weight="800" fill="#64748b">7</text>
+<text x="-51" y="3" font-size="12" font-weight="700" fill="#0f172a"><tspan x="-51" dy="0">Сонное зелье</tspan></text>
+<text x="84" y="24" font-size="9" font-weight="700" fill="#64748b" text-anchor="end" letter-spacing="0.4">СОБЫТИЕ</text>
+</g>
+<g transform="translate(438 340)">
+<rect x="-94" y="-32" width="188" height="64" rx="12" fill="#faf5ff" stroke="#9333ea" stroke-width="1.6"/>
+<rect x="-94" y="-32" width="7" height="64" rx="3.5" fill="#9333ea"/>
+<text x="-65" y="4" font-size="11" font-weight="800" fill="#9333ea">8</text>
+<text x="-51" y="3" font-size="12" font-weight="700" fill="#0f172a"><tspan x="-51" dy="0">Письмо не дошло</tspan></text>
+<text x="84" y="24" font-size="9" font-weight="700" fill="#9333ea" text-anchor="end" letter-spacing="0.4">ПОВОРОТ</text>
+</g>
+<g transform="translate(726 340)">
+<rect x="-94" y="-32" width="188" height="64" rx="12" fill="#faf5ff" stroke="#9333ea" stroke-width="1.6"/>
+<rect x="-94" y="-32" width="7" height="64" rx="3.5" fill="#9333ea"/>
+<text x="-65" y="4" font-size="11" font-weight="800" fill="#9333ea">9</text>
+<text x="-51" y="3" font-size="12" font-weight="700" fill="#0f172a"><tspan x="-51" dy="0">Ложная весть</tspan></text>
+<text x="84" y="24" font-size="9" font-weight="700" fill="#9333ea" text-anchor="end" letter-spacing="0.4">ПОВОРОТ</text>
+</g>
+<g transform="translate(150 468)">
+<rect x="-94" y="-32" width="188" height="64" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<rect x="-94" y="-32" width="7" height="64" rx="3.5" fill="#dc2626"/>
+<text x="-65" y="4" font-size="11" font-weight="800" fill="#dc2626">10</text>
+<text x="-51" y="3" font-size="12" font-weight="700" fill="#0f172a"><tspan x="-51" dy="0">Гибель в склепе</tspan></text>
+<text x="84" y="24" font-size="9" font-weight="700" fill="#dc2626" text-anchor="end" letter-spacing="0.4">КУЛЬМИНАЦИЯ</text>
+</g>
+<g transform="translate(438 468)">
+<rect x="-94" y="-32" width="188" height="64" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+<rect x="-94" y="-32" width="7" height="64" rx="3.5" fill="#059669"/>
+<text x="-65" y="4" font-size="11" font-weight="800" fill="#059669">11</text>
+<text x="-51" y="3" font-size="12" font-weight="700" fill="#0f172a"><tspan x="-51" dy="0">Кинжал Джульетты</tspan></text>
+<text x="84" y="24" font-size="9" font-weight="700" fill="#059669" text-anchor="end" letter-spacing="0.4">РАЗВЯЗКА</text>
+</g>
+<g transform="translate(726 468)">
+<rect x="-94" y="-32" width="188" height="64" rx="12" fill="#f7fee7" stroke="#65a30d" stroke-width="1.6"/>
+<rect x="-94" y="-32" width="7" height="64" rx="3.5" fill="#65a30d"/>
+<text x="-65" y="4" font-size="11" font-weight="800" fill="#65a30d">12</text>
+<text x="-51" y="3" font-size="12" font-weight="700" fill="#0f172a"><tspan x="-51" dy="0">Примирение семей</tspan></text>
+<text x="84" y="24" font-size="9" font-weight="700" fill="#65a30d" text-anchor="end" letter-spacing="0.4">ЭПИЛОГ</text>
+</g>
+</svg>

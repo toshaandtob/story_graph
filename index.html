@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сюжетный граф — интерактивный учебный проект по теории графов</title>
+  <meta name="description" content="Сюжетный граф: интерактивные графы известных историй и анализ по теории графов. Учебный проект по дискретным моделям в информатике. Разработчик: Пархоменко Антон, ИИТО, 2 курс.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f172a'/%3E%3Ccircle cx='8' cy='16' r='4' fill='%2338bdf8'/%3E%3Ccircle cx='24' cy='8' r='4' fill='%23f472b6'/%3E%3Ccircle cx='24' cy='24' r='4' fill='%2334d399'/%3E%3Cpath d='M11 14l10-5M11 18l10 5' stroke='%23e2e8f0' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sg-app">
+
+<header class="sg-topbar">
+  <div class="sg-topbar-left">
+    <button type="button" class="sg-menu-btn" data-top="menu" aria-label="Показать список историй" title="Список историй">☰</button>
+    <a class="sg-brand" href="index.html" aria-label="Сюжетный граф — на главную">
+      <svg class="sg-brand-logo" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#1e293b"/>
+        <circle cx="8" cy="16" r="4" fill="#38bdf8"/>
+        <circle cx="24" cy="8" r="4" fill="#f472b6"/>
+        <circle cx="24" cy="24" r="4" fill="#34d399"/>
+        <path d="M11 14l10-5M11 18l10 5" stroke="#e2e8f0" stroke-width="2" fill="none"/>
+      </svg>
+      <span class="sg-brand-text">
+        <b>Сюжетный граф</b>
+        <small>учебный проект по теории графов</small>
+      </span>
+    </a>
+    <div class="sg-topbar-story" id="story-meta"></div>
+  </div>
+  <nav class="sg-topbar-actions" aria-label="Действия">
+    <a class="sg-btn sg-btn--ghost" href="theory.html">Теория</a>
+    <button type="button" class="sg-btn sg-btn--ghost" data-top="new-story" title="Создать свою историю">+ Новая история</button>
+    <button type="button" class="sg-btn sg-btn--ghost" data-top="import" title="Загрузить граф из JSON">Импорт</button>
+    <button type="button" class="sg-btn sg-btn--ghost" data-top="export" title="Скачать граф в JSON">Экспорт</button>
+    <button type="button" class="sg-btn sg-btn--ghost sg-btn--hide-sm" data-top="reset" title="Вернуть исходный вид истории">Сброс</button>
+    <button type="button" class="sg-btn sg-btn--icon" data-top="print" title="Печать / сохранить в PDF" aria-label="Печать">🖨</button>
+  </nav>
+  <input type="file" id="file-input" accept=".json,application/json" hidden>
+</header>
+
+<div class="sg-workspace">
+  <aside class="sg-sidebar" id="sidebar" aria-label="Список историй">
+    <div class="sg-sidebar-head">
+      <div>
+        <h2>Истории</h2>
+        <p>Выберите произведение или создайте своё</p>
+      </div>
+      <button type="button" class="sg-sidebar-close" data-top="close-sidebar" aria-label="Закрыть список">✕</button>
+    </div>
+    <ul class="sg-story-list" id="story-list"></ul>
+    <div class="sg-sidebar-foot">
+      <div class="sg-legend">
+        <h3>Типы сцен</h3>
+        <ul id="legend-types"></ul>
+      </div>
+      <div class="sg-legend">
+        <h3>Виды связей</h3>
+        <ul id="legend-edges"></ul>
+      </div>
+      <p class="sg-sidebar-note">Новая история сохраняется в вашем браузере (localStorage) и доступна после перезагрузки страницы.</p>
+    </div>
+  </aside>
+
+  <main class="sg-stage">
+    <section class="sg-canvas-wrap" aria-label="Визуализация сюжетного графа">
+      <div id="graph-canvas" class="sg-canvas"></div>
+    </section>
+  </main>
+
+  <aside class="sg-panel" aria-label="Сведения и анализ">
+    <div class="sg-tabs" role="tablist">
+      <button type="button" class="sg-tab is-active" data-tab="info" role="tab">Сведения</button>
+      <button type="button" class="sg-tab" data-tab="analysis" role="tab">Анализ графа</button>
+    </div>
+    <div class="sg-panel-body" id="side-panel"></div>
+  </aside>
+</div>
+
+<footer class="sg-footer">
+  <div class="sg-footer-main">
+    <span>Учебный проект по дисциплине «Дискретные модели в информатике»</span>
+    <span class="sg-footer-sep">·</span>
+    <span>Тема: основы теории графов — сюжетный граф истории</span>
+  </div>
+  <div class="sg-footer-author">
+    Разработчик: <b>Пархоменко Антон</b>, ИИТО, 2 курс
+  </div>
+</footer>
+
+<div id="toast" class="sg-toast" role="status" aria-live="polite"></div>
+<div id="sg-modal-root" class="sg-modal-root"></div>
+
+<script src="js/core/graph.js"></script>
+<script src="js/core/algorithms.js"></script>
+<script src="js/core/domain.js"></script>
+<script src="js/data/stories.js"></script>
+<script src="js/render/layout.js"></script>
+<script src="js/render/scene.js"></script>
+<script src="js/ui/info.js"></script>
+<script src="js/ui/analysis.js"></script>
+<script src="js/ui/editor.js"></script>
+<script src="js/app.js"></script>
+<script>
+  // Заполняем легенду в сайдбаре из справочника типов сцен и видов связей.
+  (function () {
+    if (!window.SG || !window.SG.Domain) return;
+    var D = window.SG.Domain;
+    var typesEl = document.getElementById('legend-types');
+    var edgesEl = document.getElementById('legend-edges');
+    if (typesEl) {
+      typesEl.innerHTML = Object.keys(D.NODE_TYPES).map(function (k) {
+        var t = D.NODE_TYPES[k];
+        return '<li><span class="sg-legend-dot" style="background:' + t.color + '"></span>' + D.esc(t.label) + '</li>';
+      }).join('');
+    }
+    if (edgesEl) {
+      edgesEl.innerHTML = Object.keys(D.EDGE_KINDS).map(function (k) {
+        var e = D.EDGE_KINDS[k];
+        return '<li><span class="sg-legend-line" style="border-top-color:' + e.color + (e.dash.length ? ';border-top-style:dashed' : '') + '"></span>' + D.esc(e.label) + '</li>';
+      }).join('');
+    }
+  })();
+</script>
+</body>
+</html>
