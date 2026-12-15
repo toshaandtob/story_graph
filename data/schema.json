@@ -1,0 +1,78 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://toshaandtob.github.io/story_graph/data/schema.json",
+  "title": "Сюжетный граф истории",
+  "description": "Формат JSON-файла для импорта/экспорта сюжетного графа в проекте «Сюжетный граф». Разработчик: Пархоменко Антон, ИИТО, 2 курс.",
+  "type": "object",
+  "required": ["nodes"],
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "description": "Параметры истории.",
+      "additionalProperties": true,
+      "properties": {
+        "id": { "type": "string", "maxLength": 64, "description": "Идентификатор истории (латиница, цифры, дефис)." },
+        "title": { "type": "string", "maxLength": 120, "description": "Название истории." },
+        "workAuthor": { "type": "string", "maxLength": 120, "description": "Автор произведения." },
+        "type": { "type": "string", "maxLength": 40, "description": "Тип произведения: роман, пьеса, сказка, фильм…" },
+        "year": { "type": "string", "maxLength": 20, "description": "Год или эпоха." },
+        "description": { "type": "string", "maxLength": 600, "description": "Краткое описание." },
+        "insight": { "type": "string", "maxLength": 600, "description": "Что показывает граф (вывод для панели истории)." },
+        "custom": { "type": "boolean", "description": "Признак пользовательской истории." }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 200,
+      "description": "Сцены истории — вершины графа.",
+      "items": {
+        "type": "object",
+        "required": ["title"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[\\w\\u0400-\\u04FF-]+$",
+            "maxLength": 64,
+            "description": "Идентификатор вершины: буквы, цифры, дефис, подчёркивание. Если не указан или повторяется — будет назначен автоматически."
+          },
+          "title": { "type": "string", "maxLength": 80, "description": "Название сцены (обязательно)." },
+          "type": {
+            "type": "string",
+            "enum": ["setup", "event", "conflict", "twist", "climax", "resolution", "epilogue"],
+            "default": "event",
+            "description": "Тип сцены: завязка, событие, конфликт, поворот, кульминация, развязка, эпилог."
+          },
+          "chapter": { "type": "string", "maxLength": 60, "description": "Глава, акт или часть." },
+          "characters": {
+            "type": "array",
+            "items": { "type": "string", "maxLength": 40 },
+            "description": "Персонажи сцены."
+          },
+          "summary": { "type": "string", "maxLength": 600, "description": "Что происходит в сцене." }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "default": [],
+      "description": "Связи между сценами — дуги графа.",
+      "items": {
+        "type": "object",
+        "required": ["from", "to"],
+        "properties": {
+          "from": { "type": "string", "description": "id сцены-причины." },
+          "to": { "type": "string", "description": "id сцены-следствия. from == to — петля." },
+          "kind": {
+            "type": "string",
+            "enum": ["cause", "lead", "parallel", "loop"],
+            "default": "lead",
+            "description": "Вид связи: причина → следствие, последовательно, параллельная линия, кольцо / возврат."
+          },
+          "label": { "type": "string", "maxLength": 60, "description": "Короткая подпись на стрелке." }
+        }
+      }
+    }
+  }
+}
