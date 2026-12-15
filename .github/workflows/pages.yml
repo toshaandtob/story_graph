@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - main
+  pull_request:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
@@ -27,6 +30,7 @@ jobs:
         run: npm test
 
   deploy:
+    if: github.event_name != 'pull_request'
     needs: test
     runs-on: ubuntu-latest
     environment:
@@ -35,6 +39,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+        with:
+          # Если GitHub Pages ещё не включён, включить его с источником «GitHub Actions».
+          enablement: true
       - name: Сборка статического сайта
         run: |
           mkdir -p _site
