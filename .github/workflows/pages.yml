@@ -38,10 +38,9 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      # GitHub Pages должен быть включён в Settings → Pages → Build and deployment → Source: GitHub Actions.
+      # GITHUB_TOKEN не имеет прав администратора, чтобы включить Pages автоматически.
       - uses: actions/configure-pages@v5
-        with:
-          # Если GitHub Pages ещё не включён, включить его с источником «GitHub Actions».
-          enablement: true
       - name: Сборка статического сайта
         run: |
           mkdir -p _site
