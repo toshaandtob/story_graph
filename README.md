@@ -19,7 +19,7 @@
 
 ## Демо (GitHub Pages)
 
-После публикации сайт доступен по адресу: **https://toshaandtob.github.io/story_graph/**
+После публикации сайт доступен по адресу: **https://toshaandtob.github.io/story_graph/**. При первой настройке репозитория откройте **Settings → Pages → Build and deployment → Source: GitHub Actions**. Затем workflow `Deploy to GitHub Pages` будет публиковать сайт при обновлении `main` (после успешных тестов).
 
 Страницы:
 
